@@ -9,9 +9,11 @@ MNIST veri seti ile eğittiğim Evrişimli Sinir Ağı (CNN) modelini kullanarak
 
 ### Örnek Çıktılar
 
-| Rakam 4 Tahmini | Rakam 6 Tahmini |
-| :---: | :---: |
-| ![Tahmin 4](Ekran%20görüntüsü%202026-09-15%20185722.png) | ![Tahmin 6](Ekran%20görüntüsü%202026-09-15%20185734.png) |
+<img width="839" height="398" alt="tahmın4" src="https://github.com/user-attachments/assets/05d3c2fb-5108-4dea-b546-17951621e0d0" />
+<img width="763" height="408" alt="tahmın6" src="https://github.com/user-attachments/assets/535d1b38-ec7f-4f02-8714-a0b69a4464bf" />
+
+
+
 
 ### Kullanılan Araçlar
 
